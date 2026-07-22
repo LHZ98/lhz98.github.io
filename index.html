@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haozhe (Steven) Liu — AI / ML Engineer &amp; Researcher</title>
+  <meta name="description" content="Haozhe (Steven) Liu — AI Ph.D. specializing in production ML systems, LLM agents, recommendation systems, and multimodal learning. Industry experience at Meta and multiple first-authored publications." />
+  <meta name="author" content="Haozhe (Steven) Liu" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:title" content="Haozhe (Steven) Liu — AI / ML Engineer & Researcher" />
+  <meta property="og:description" content="AI Ph.D. specializing in production ML systems, LLM agents, recommendation, and multimodal learning. Experience at Meta with first-authored publications in CV and medical AI." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%236366f1'/%3E%3Ctext x='50' y='68' font-size='54' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EHL%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- ===== Progress bar ===== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__brand" aria-label="Home">
+        <span class="nav__monogram">HL</span>
+        <span class="nav__name">Haozhe&nbsp;Liu</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__blob hero__blob--1"></div>
+        <div class="hero__blob hero__blob--2"></div>
+        <div class="hero__blob hero__blob--3"></div>
+      </div>
+
+      <div class="container hero__content">
+       <div class="hero__text">
+        <p class="hero__eyebrow reveal">
+          <span class="status-dot"></span> Available for full-time roles &middot; Fall 2026
+        </p>
+        <h1 class="hero__title reveal">
+          Haozhe <span class="hero__nick">(Steven)</span> Liu
+        </h1>
+        <p class="hero__tagline reveal">
+          AI Ph.D. building <span class="grad-text">production ML systems</span>,
+          <span class="grad-text">LLM agents</span>, and
+          <span class="grad-text">recommendation</span> &amp; multimodal models —
+          from research idea to real-world deployment.
+        </p>
+        <p class="hero__sub reveal">
+          Software Engineer Intern at <strong>Meta</strong> &middot; First-authored publications across
+          computer vision and medical AI &middot; Seeking full-time ML/AI software engineering roles.
+        </p>
+
+        <div class="hero__cta reveal">
+          <a class="btn btn--primary" href="#contact">Get in touch</a>
+          <a class="btn btn--ghost" href="assets/Haozhe_Liu_Resume.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download Résumé
+          </a>
+        </div>
+
+        <div class="hero__socials reveal">
+          <a href="mailto:lhzcareer@gmail.com" aria-label="Email" title="lhzcareer@gmail.com">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/haozhe-liu-26a7971a9/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.5 8h4V24h-4V8zM8.5 8h3.8v2.2h.05c.53-1 1.83-2.2 3.77-2.2 4.03 0 4.78 2.65 4.78 6.1V24h-4v-7c0-1.67-.03-3.8-2.32-3.8-2.32 0-2.68 1.8-2.68 3.68V24h-4V8z"/></svg>
+          </a>
+          <a href="https://lhz98.github.io/Steven.github.io/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.24-3.23-.13-.3-.54-1.53.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.23 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z"/></svg>
+          </a>
+        </div>
+       </div><!-- /hero__text -->
+
+       <div class="hero__portrait reveal">
+         <div class="hero__portrait-ring">
+           <img src="assets/profile.jpg" alt="Haozhe (Steven) Liu" class="hero__photo"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='grid';" />
+           <div class="hero__photo-fallback" style="display:none">HL</div>
+         </div>
+         <span class="hero__portrait-badge" title="Meta">
+           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+           Ph.D. · Meta
+         </span>
+       </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to content">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">01 — About</span>
+          <h2 class="section__title">From research idea to deployed model</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              I'm an <strong>AI Ph.D. candidate</strong> at Stevens Institute of Technology (graduating
+              August 2026), specializing in <strong>production ML systems, LLM agents, recommendation
+              systems, and multimodal learning</strong>. My work spans the full arc from research
+              hypothesis to shipped model.
+            </p>
+            <p>
+              At <strong>Meta</strong>, I improved ranking for Facebook Feed's billion-user recommendation
+              model and built <strong>FAMP-Auto</strong>, a fully autonomous multi-agent system that mines,
+              implements, and evaluates model-optimization ideas with no human in the loop. Across earlier
+              roles and my doctoral research, I've published multiple first-authored papers in computer
+              vision and medical AI.
+            </p>
+            <p>
+              I'm now seeking <strong>full-time ML/AI software engineering roles</strong>, available to
+              start in Fall 2026.
+            </p>
+
+            <div class="about__focus">
+              <span class="chip">Recommendation Systems</span>
+              <span class="chip">LLM Agents</span>
+              <span class="chip">Multimodal Learning</span>
+              <span class="chip">Computer Vision</span>
+              <span class="chip">Medical AI</span>
+            </div>
+          </div>
+
+          <aside class="about__stats reveal">
+            <div class="stat">
+              <span class="stat__num" data-count="7">0</span>
+              <span class="stat__label">Publications<br/>(4 first-authored)</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="3">0</span>
+              <span class="stat__label">Industry<br/>Internships</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num"><span data-count="5">0</span>+</span>
+              <span class="stat__label">Years of ML<br/>Research</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">Ph.D.</span>
+              <span class="stat__label">Medical AI<br/>Track</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">02 — Experience</span>
+          <h2 class="section__title">Industry Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Meta -->
+          <article class="tl-item reveal">
+            <div class="tl-item__marker"></div>
+            <div class="tl-item__card">
+              <div class="tl-item__top">
+                <div>
+                  <h3 class="tl-item__role">Software Engineer Intern</h3>
+                  <p class="tl-item__org">Meta Platforms <span class="tl-item__loc">· California</span></p>
+                </div>
+                <span class="tl-item__date">Jun 2026 – Sep 2026 <em>(Expected)</em></span>
+              </div>
+              <ul class="tl-item__points">
+                <li>Improved ranking for <strong>Facebook Feed's billion-user</strong> production recommendation model by jointly introducing <strong>Segment-ID embeddings</strong> and a <strong>TokenMixer</strong> feature-interaction module — delivering an average <strong>+0.18% NE gain</strong> on comment-view and <strong>+0.13%</strong> on meaningful-social-interaction across three regional datasets (global, USCA, USCAYA) in offline evaluation.</li>
+                <li>Built <strong>FAMP-Auto</strong>, an autonomous multi-agent system that analyzes production ranking pipelines, mines optimization ideas from historical / internal / external sources, implements code changes, launches distributed training jobs, and evaluates experiments on offline NE and QPS — <strong>fully autonomous, no human in the loop</strong>.</li>
+                <li>Ran FAMP-Auto across <strong>Facebook Main Feed</strong> and <strong>Reels</strong> ranking models, surfacing <strong>4 high-potential candidates</strong> from 15 auto-generated ideas.</li>
+                <li>Designed a <strong>two-tier memory</strong> (per-run state + cross-run knowledge store) so the system continuously learns from past outcomes — persisting each trial's verdict/metrics, blocklisting failed ideas, and reusing prior wins.</li>
+              </ul>
+              <div class="tl-item__tags">
+                <span>Recommendation Systems</span><span>Multi-Agent LLM</span><span>Distributed Training</span><span>Ranking</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Colgate -->
+          <article class="tl-item reveal">
+            <div class="tl-item__marker"></div>
+            <div class="tl-item__card">
+              <div class="tl-item__top">
+                <div>
+                  <h3 class="tl-item__role">Research Scientist Intern</h3>
+                  <p class="tl-item__org">Colgate-Palmolive <span class="tl-item__loc">· New Jersey</span></p>
+                </div>
+                <span class="tl-item__date">May 2024 – Aug 2024</span>
+              </div>
+              <ul class="tl-item__points">
+                <li>Built a <strong>multimodal recommendation system</strong> with <strong>LangChain</strong> and <strong>RAG</strong> that fuses visual and textual embeddings and performs vector retrieval over a product knowledge base to generate grounded recommendations.</li>
+                <li>Developed a vision-language model pairing a <strong>Swin Transformer</strong> image encoder with a <strong>LLaMA-3</strong> decoder under a <strong>CLIP-style contrastive objective</strong>, improving BLEU by <strong>24%</strong> over SOTA on veterinary diagnostic report generation and nutrition recommendation.</li>
+                <li>Designed a super-resolution pipeline for pet-food X-ray tomography that cut acquisition time <strong>~12×</strong> (~12h → ~1h per sample) with less than <strong>1.5%</strong> accuracy loss.</li>
+              </ul>
+              <div class="tl-item__tags">
+                <span>Multimodal</span><span>RAG</span><span>Vision-Language</span><span>Super-Resolution</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tencent -->
+          <article class="tl-item reveal">
+            <div class="tl-item__marker"></div>
+            <div class="tl-item__card">
+              <div class="tl-item__top">
+                <div>
+                  <h3 class="tl-item__role">Software Engineer Intern</h3>
+                  <p class="tl-item__org">Tencent Smart Healthcare <span class="tl-item__loc">· China</span></p>
+                </div>
+                <span class="tl-item__date">May 2023 – Aug 2023</span>
+              </div>
+              <ul class="tl-item__points">
+                <li>Fine-tuned <strong>LLaMA-2</strong> with <strong>LoRA</strong> into a multimodal report generator that fuses CNN imaging features and structured patient history via cross-attention, improving report coherence and diagnostic accuracy.</li>
+                <li>Deployed the model behind a forum chatbot with <strong>RESTful APIs</strong>, <strong>Redis</strong> caching, and backend optimization — cutting response latency <strong>50%</strong> and lifting reply accuracy <strong>30%</strong> after domain-specific fine-tuning.</li>
+                <li>Led design and build of a medical social-networking platform with <strong>Figma</strong> and <strong>React/Redux</strong>, improving engagement through an intuitive UI/UX tailored for healthcare communities.</li>
+              </ul>
+              <div class="tl-item__tags">
+                <span>LLM Fine-Tuning</span><span>LoRA</span><span>Backend</span><span>Full-Stack</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Research ===== -->
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">03 — Research</span>
+          <h2 class="section__title">Doctoral Research</h2>
+          <p class="section__lead">Research Assistant in Dr. Yu Gan's Lab, Stevens Institute of Technology.</p>
+        </div>
+
+        <div class="research__grid">
+          <article class="rcard reveal">
+            <button class="rcard__figure" data-full="assets/research/retinal.png" data-caption="Stage-Aware Retinal Image Generation — geometry-aware vascular transformation, structure–appearance conditioned diffusion, and stage-controlled sampling." aria-label="Enlarge figure">
+              <img src="assets/research/retinal.png" alt="Stage-Aware Retinal Image Generation architecture" loading="lazy" />
+              <span class="rcard__zoom" aria-hidden="true">⤢</span>
+            </button>
+            <div class="rcard__head">
+              <span class="rcard__icon">🩺</span>
+              <span class="rcard__date">Nov 2025 – Mar 2026</span>
+            </div>
+            <h3 class="rcard__title">Stage-Aware Retinal Image Generation via Structure–Appearance Diffusion</h3>
+            <ul class="rcard__points">
+              <li>Developed a controllable retinal image generation framework using diffusion models for stage-aware synthesis.</li>
+              <li>Designed a structure–appearance conditioned diffusion architecture combining vessel masks and ViT embeddings to disentangle vascular geometry from global appearance.</li>
+              <li>Implemented geometry-aware vascular mask editing to control tortuosity and caliber for disease-stage simulation.</li>
+              <li>Improved DR classification accuracy by <strong>5.3%</strong> and ROP by <strong>6.7%</strong> using stage-balanced synthetic data.</li>
+            </ul>
+            <div class="rcard__tags"><span>Diffusion Models</span><span>ViT</span><span>Controllable Generation</span></div>
+          </article>
+
+          <article class="rcard reveal">
+            <button class="rcard__figure" data-full="assets/research/hallucination.jpg" data-caption="Triplet Entity Knowledge Distillation — entity triplet extraction, hallucination detection with multi-head knowledge distillation, and in-context report correction." aria-label="Enlarge figure">
+              <img src="assets/research/hallucination.jpg" alt="Triplet Entity Knowledge Distillation framework" loading="lazy" />
+              <span class="rcard__zoom" aria-hidden="true">⤢</span>
+            </button>
+            <div class="rcard__head">
+              <span class="rcard__icon">🧠</span>
+              <span class="rcard__date">Jun 2025 – Nov 2025</span>
+            </div>
+            <h3 class="rcard__title">Triplet Entity Knowledge Distillation for Object Hallucination Mitigation</h3>
+            <ul class="rcard__points">
+              <li>Designed a scalable semantic-entropy framework for hallucination detection in large radiology report models.</li>
+              <li>Performed patch-level disease checking on 8 diseases and 6 anatomy regions using a mean-teacher strategy.</li>
+              <li>Built a ViT–MiniLM multimodal model combining multi-view images and patient text for diagnosis.</li>
+              <li>Achieved <strong>SOTA</strong> on MIMIC-CXR and IU X-Ray with higher BLEU, ROUGE, and clinical F1/Recall.</li>
+            </ul>
+            <div class="rcard__tags"><span>Hallucination</span><span>Knowledge Distillation</span><span>Multimodal</span></div>
+          </article>
+
+          <article class="rcard reveal">
+            <button class="rcard__figure" data-full="assets/research/adaptive-zoom.png" data-caption="Adaptive Region-Based Super-Resolution — object detection for ROI selection, Gaussian-based adaptive super-resolution (ASR), and edge-enhanced center-focusing segmentation (ECS)." aria-label="Enlarge figure">
+              <img src="assets/research/adaptive-zoom.png" alt="Adaptive region-based super-resolution and segmentation architecture" loading="lazy" />
+              <span class="rcard__zoom" aria-hidden="true">⤢</span>
+            </button>
+            <div class="rcard__head">
+              <span class="rcard__icon">🔬</span>
+              <span class="rcard__date">Aug 2024 – Feb 2025</span>
+            </div>
+            <h3 class="rcard__title">Adaptive Region-Based Medical Image Segmentation &amp; Super-Resolution</h3>
+            <ul class="rcard__points">
+              <li>Developed a super-resolution framework that zooms into target regions of medical images, increasing Dice score by <strong>12%</strong> and cutting GPU cost by <strong>57%</strong>.</li>
+              <li>Designed CNN architectures and custom loss functions; ran comparative studies in TensorFlow.</li>
+              <li>Enhanced YOLOv11 with position encoding for spatial information, improving detection IoU by <strong>7%</strong> across 3 public datasets.</li>
+            </ul>
+            <div class="rcard__tags"><span>Super-Resolution</span><span>Segmentation</span><span>YOLOv11</span></div>
+          </article>
+
+          <article class="rcard reveal">
+            <button class="rcard__figure" data-full="assets/research/label-correction.png" data-caption="Label Correction Framework — label-quality evaluation with pixel/image-level reweighting, confidence-based self-correction, and curriculum-learning (CL) retraining." aria-label="Enlarge figure">
+              <img src="assets/research/label-correction.png" alt="Label correction framework for medical image segmentation" loading="lazy" />
+              <span class="rcard__zoom" aria-hidden="true">⤢</span>
+            </button>
+            <div class="rcard__head">
+              <span class="rcard__icon">🏷️</span>
+              <span class="rcard__date">Sep 2023 – Mar 2024</span>
+            </div>
+            <h3 class="rcard__title">Label Correction Framework for Medical Image Segmentation</h3>
+            <ul class="rcard__points">
+              <li>Constructed a segmentation label-correction UNet model built on the weakly-supervised SAM model.</li>
+              <li>Applied curriculum learning to order training data by shape complexity and background noise ratio.</li>
+              <li>Used Monte Carlo sampling to estimate pixel uncertainty and correct noisy labels accordingly.</li>
+              <li>Applied diffusion models to generate synthetic images, enhancing data diversity and robustness.</li>
+            </ul>
+            <div class="rcard__tags"><span>SAM</span><span>UNet</span><span>Curriculum Learning</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Publications ===== -->
+    <section class="section section--alt" id="publications">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">04 — Publications</span>
+          <h2 class="section__title">Selected Publications</h2>
+          <p class="section__lead"><strong>H. Liu</strong> denotes the author. Four first-authored papers across CV and medical AI.</p>
+        </div>
+
+        <div class="pub__filters reveal" role="tablist" aria-label="Filter publications">
+          <button class="pub__filter is-active" data-filter="all">All</button>
+          <button class="pub__filter" data-filter="published">Published</button>
+          <button class="pub__filter" data-filter="review">Under Review</button>
+        </div>
+
+        <ol class="pub__list">
+          <li class="pub reveal" data-status="published">
+            <div class="pub__year">2025</div>
+            <div class="pub__body">
+              <p class="pub__title"><strong>H. Liu</strong>, A. Shamouila, X. Song, et&nbsp;al. — Tortuosity Controllable Retinal Fundus Image Generation using Conditional Diffusion Model</p>
+              <div class="pub__meta">
+                <span class="pub__venue">SPIE</span>
+                <span class="badge badge--pub">Published</span>
+                <span class="badge badge--first">First author</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub reveal" data-status="published">
+            <div class="pub__year">2024</div>
+            <div class="pub__body">
+              <p class="pub__title"><strong>H. Liu</strong>, M. Babaei, X. Liu, et&nbsp;al. — An Adaptive Region-Based Super-Resolution Framework for High-Fidelity Medical Image Segmentation</p>
+              <div class="pub__meta">
+                <span class="pub__venue">Medical Image Analysis (MIA)</span>
+                <span class="badge badge--pub">Published</span>
+                <span class="badge badge--first">First author</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub reveal" data-status="published">
+            <div class="pub__year">2025</div>
+            <div class="pub__body">
+              <p class="pub__title"><strong>H. Liu</strong>, Y. Zhang, Y. Gan, et&nbsp;al. — Objective Assessment of Medication Adherence Through Automated Pill Detection Using a Computer Vision Framework</p>
+              <div class="pub__meta">
+                <span class="pub__venue">Biomedical Engineering Society</span>
+                <span class="badge badge--pub">Poster</span>
+                <span class="badge badge--first">First author</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub reveal" data-status="published">
+            <div class="pub__year">2023</div>
+            <div class="pub__body">
+              <p class="pub__title">X. Li, <strong>H. Liu</strong>, X. Song, et&nbsp;al. — Generating Virtual Histology Staining of Human Coronary OCT Images using Transformer-based Neural Network</p>
+              <div class="pub__meta">
+                <span class="pub__venue">SPIE Photonics West</span>
+                <span class="badge badge--pub">Oral</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub reveal" data-status="review">
+            <div class="pub__year">2026</div>
+            <div class="pub__body">
+              <p class="pub__title"><strong>H. Liu</strong>, X. Hou, S. Sen, et&nbsp;al. — Enhancing Screen Time Identification in Children with a Multi-View Vision Language Model and Screen Time Tracker</p>
+              <div class="pub__meta">
+                <span class="pub__venue">JBHI</span>
+                <span class="badge badge--review">Under review</span>
+                <span class="badge badge--first">First author</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub reveal" data-status="review">
+            <div class="pub__year">2026</div>
+            <div class="pub__body">
+              <p class="pub__title">M. Babaei, <strong>H. Liu</strong>, Y. Gan, et&nbsp;al. — TeCoDi-Refiner: Temporal Consensus Diffusion for Cell Segmentation Refinement</p>
+              <div class="pub__meta">
+                <span class="pub__venue">NeurIPS</span>
+                <span class="badge badge--review">Under review</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub reveal" data-status="review">
+            <div class="pub__year">2026</div>
+            <div class="pub__body">
+              <p class="pub__title"><strong>H. Liu</strong>, M. Babaei, A. Shamouila, Y. Gan, et&nbsp;al. — Stage-Aware Retinal Image Generation via Structure–Appearance Conditioned Diffusion</p>
+              <div class="pub__meta">
+                <span class="pub__venue">AAAI</span>
+                <span class="badge badge--review">Under review</span>
+                <span class="badge badge--first">First author</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">05 — Skills</span>
+          <h2 class="section__title">Technical Toolbox</h2>
+        </div>
+
+        <div class="skills__grid">
+          <div class="skillcard reveal">
+            <h3 class="skillcard__title">Expertise</h3>
+            <div class="skillcard__pills">
+              <span>Deep Learning</span><span>Recommendation Systems</span><span>LLM Agents</span><span>Computer Vision</span><span>NLP</span><span>Multimodal</span>
+            </div>
+          </div>
+
+          <div class="skillcard reveal">
+            <h3 class="skillcard__title">Languages</h3>
+            <div class="skillcard__pills">
+              <span>Python</span><span>C/C++</span><span>Java</span><span>SQL</span><span>JavaScript / TypeScript</span><span>MATLAB</span>
+            </div>
+          </div>
+
+          <div class="skillcard reveal">
+            <h3 class="skillcard__title">ML / DL Frameworks</h3>
+            <div class="skillcard__pills">
+              <span>PyTorch</span><span>PyTorch Lightning</span><span>Accelerate</span><span>TensorFlow</span><span>Diffusers</span><span>Scikit-learn</span><span>Keras</span>
+            </div>
+          </div>
+
+          <div class="skillcard reveal">
+            <h3 class="skillcard__title">LLM &amp; Systems</h3>
+            <div class="skillcard__pills">
+              <span>OpenAI / Claude API</span><span>LoRA / PEFT</span><span>RAG</span><span>LangChain</span><span>HuggingFace</span><span>Multi-Agent Orchestration</span><span>REST APIs</span><span>Redis</span><span>Docker</span><span>Git</span><span>Distributed Training</span>
+            </div>
+          </div>
+
+          <div class="skillcard reveal">
+            <h3 class="skillcard__title">Vision Models</h3>
+            <div class="skillcard__pills">
+              <span>UNet</span><span>Swin-UNet</span><span>ResNet</span><span>YOLO</span><span>GANs</span><span>SAM</span><span>DDPM</span><span>ViT</span><span>DINO</span><span>CLIP / BLIP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">06 — Education</span>
+          <h2 class="section__title">Education</h2>
+        </div>
+
+        <div class="edu">
+          <article class="edu__item reveal">
+            <div class="edu__logo">PhD</div>
+            <div class="edu__body">
+              <div class="edu__top">
+                <h3>Stevens Institute of Technology</h3>
+                <span class="edu__date">Sep 2023 – Aug 2026 <em>(Expected)</em></span>
+              </div>
+              <p class="edu__degree">Ph.D. in Biomedical Engineering — <span>Medical Artificial Intelligence Track</span></p>
+              <p class="edu__meta">New Jersey · GPA 3.83</p>
+            </div>
+          </article>
+
+          <article class="edu__item reveal">
+            <div class="edu__logo">MS</div>
+            <div class="edu__body">
+              <div class="edu__top">
+                <h3>University of California, San Diego</h3>
+                <span class="edu__date">Sep 2020 – Dec 2022</span>
+              </div>
+              <p class="edu__degree">M.S. in Electrical &amp; Computer Engineering — <span>Image Processing Track</span></p>
+              <p class="edu__meta">California · GPA 3.80</p>
+            </div>
+          </article>
+
+          <article class="edu__item reveal">
+            <div class="edu__logo">BS</div>
+            <div class="edu__body">
+              <div class="edu__top">
+                <h3>Rensselaer Polytechnic Institute</h3>
+                <span class="edu__date">Sep 2016 – May 2020</span>
+              </div>
+              <p class="edu__degree">B.S. in Electrical Engineering</p>
+              <p class="edu__meta">New York · GPA 3.65</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="honors reveal">
+          <h3 class="honors__title">Honors &amp; Activities</h3>
+          <ul class="honors__list">
+            <li>
+              <span class="honors__icon">🏆</span>
+              <span><strong>Stevens Excellence Doctoral Fellowship</strong>, 2024 — highly selective Ph.D. award ($30,000).</span>
+            </li>
+            <li>
+              <span class="honors__icon">🎓</span>
+              <span><strong>President</strong>, <a href="https://spie.org/membership/student-resources/student-chapters" target="_blank" rel="noopener">SPIE Student Chapter</a> at Stevens (New Jersey's first) — led STEM outreach to local students.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__card reveal">
+          <span class="section__tag">07 — Contact</span>
+          <h2 class="contact__title">Let's build something.</h2>
+          <p class="contact__lead">
+            I'm actively seeking <strong>full-time ML/AI software engineering roles</strong> starting Fall 2026.
+            I'd love to hear about your team and the problems you're solving.
+          </p>
+          <div class="contact__actions">
+            <a class="btn btn--primary" href="mailto:lhzcareer@gmail.com">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              lhzcareer@gmail.com
+            </a>
+            <a class="btn btn--ghost" href="assets/Haozhe_Liu_Resume.pdf" target="_blank" rel="noopener">Download Résumé</a>
+          </div>
+          <div class="contact__links">
+            <a href="https://www.linkedin.com/in/haozhe-liu-26a7971a9/" target="_blank" rel="noopener">LinkedIn</a>
+            <span>·</span>
+            <a href="https://lhz98.github.io/Steven.github.io/" target="_blank" rel="noopener">GitHub</a>
+            <span>·</span>
+            <a href="tel:8588882855">858-888-2855</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Lightbox ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Figure viewer">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+    <figure class="lightbox__inner">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year">2026</span> Haozhe (Steven) Liu</span>
+      <span class="footer__built">Designed &amp; built from scratch · Fall 2026</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
